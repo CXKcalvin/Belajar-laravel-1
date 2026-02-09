@@ -1,0 +1,62 @@
+body{
+    margin: 0;
+}
+
+/* Bagian Judul */
+.container-judul{
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(to bottom, rgb(196, 0, 0) 300px, black);
+    color: white;
+}
+
+/* Bagian Isi */
+.container-isi{
+    background: black;
+    color: white;
+    padding: 20px;
+}
+
+.container-isi span{
+        font-size: 40px;
+}
+
+.container-isi Button{
+    margin-top: 20px;
+        width: 200px;
+        height: 50px;
+        font-size: 20px;
+        background-color: red;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+}
+
+.isi{
+    display: flex;
+}
+
+.deskripsi{
+    padding: 20px;
+
+}
+
+svg{
+    width: 500px;
+    height: 500px;
+    fill: red;
+}
+
+/* Bagian Footer */
+
+footer{ 
+    text-shadow: 0 0 5px cyan,
+                 0 0 10px cyan,
+                 0 0 20px cyan
+    ;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+}

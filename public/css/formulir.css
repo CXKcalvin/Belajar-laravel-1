@@ -1,0 +1,99 @@
+body{
+    text-align: center;
+    background: url("https://images6.alphacoders.com/430/thumb-1920-430892.png") no-repeat;
+    background-size: cover;
+}
+
+h1{
+    color: white;
+    text-shadow: 0 0 10px red,
+                 0 0 20px red,
+                 0 0 30px red,
+                 0 0 40px red,
+                 0 0 50px red,
+                 0 0 60px red;
+}
+
+/* Bagian Form */
+
+.container-form{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 80dvh;
+    align-items: center;
+}
+
+.container-form form{
+    width: 50vw;
+    height: 60vh;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 5px 10px black;
+    color: white;
+    border-radius: 20px;
+    align-items: center;
+    padding: 20px;
+    border: 0;
+}
+
+.container-form input{
+    width: 50%;
+    height: 20px;
+    margin: 10px 0;
+    border-radius: 7px;
+    background-color: gray;
+    color: white;
+    transition: transform 0.3s ease;
+    border: 0;
+}
+
+.container-form textarea{
+    border: 0;
+    resize: none; 
+    border-radius: 5px;
+    background-color: gray;
+    color: white;
+    margin-top: 10px;
+    transition: transform 0.3s ease;
+}
+
+.container-form textarea:focus, input:focus{
+    box-shadow: 0 0 20px red;
+    transform: scale(1.1);
+}
+
+/* Bagian Button */
+
+button{
+    margin: 5vh 3vw;
+    bottom: 0;
+    width: 10vw;
+    height: 5vh;
+    border-radius: 8px;
+    border: 0;
+    transition: transform 0.3s ease-in-out;
+}
+
+.submit{
+    background-color: cyan;
+}
+
+.cancel{
+    color: white;
+    background-color: red;
+}
+
+button:hover {
+  cursor: pointer;
+  transform: scale(1.2);
+}
+
+.submit:hover{
+    box-shadow: 0 0 40px cyan;
+}
+
+.cancel:hover{
+    box-shadow: 0 0 40px red;
+}
+
+
