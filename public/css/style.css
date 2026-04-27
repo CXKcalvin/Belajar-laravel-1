@@ -1,62 +1,65 @@
-body{
-    margin: 0;
-}
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
 
-/* Bagian Judul */
-.container-judul{
-    text-align: center;
-    padding: 20px;
-    background: linear-gradient(to bottom, rgb(196, 0, 0) 300px, black);
-    color: white;
-}
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
 
-/* Bagian Isi */
-.container-isi{
-    background: black;
-    color: white;
-    padding: 20px;
-}
+        .laravel-logo {
+            transition: all 0.6s ease;
+        }
 
-.container-isi span{
-        font-size: 40px;
-}
+        .laravel-logo:hover {
+            transform: rotate(12deg) scale(1.08);
+        }
 
-.container-isi Button{
-    margin-top: 20px;
-        width: 200px;
-        height: 50px;
-        font-size: 20px;
-        background-color: red;
-        color: white;
-        border: none;
-        border-radius: 10px;
-        cursor: pointer;
-}
+        .content-card {
+            transition: all 0.5s ease;
+        }
 
-.isi{
-    display: flex;
-}
+        .content-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
 
-.deskripsi{
-    padding: 20px;
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeUp 0.8s forwards;
+        }
 
-}
+        @keyframes fadeUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
 
-svg{
-    width: 500px;
-    height: 500px;
-    fill: red;
-}
+        .title-underline {
+            position: relative;
+            display: inline-block;
+        }
 
-/* Bagian Footer */
+        .title-underline::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 60%;
+            height: 4px;
+            background: linear-gradient(to right, #f97316, #fb923c);
+            border-radius: 2px;
+            transition: width 0.4s ease;
+        }
 
-footer{ 
-    text-shadow: 0 0 5px cyan,
-                 0 0 10px cyan,
-                 0 0 20px cyan
-    ;
-    background-color: black;
-    color: white;
-    font-size: 20px;
-    padding: 10px;
-}
+        .title-underline:hover::after {
+            width: 100%;
+        }
+
+        button {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 15px -3px rgb(249 115 22 / 0.3);
+        }

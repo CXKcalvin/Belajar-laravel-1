@@ -24,6 +24,9 @@ class HalamanController extends Controller
         $tamu -> keperluan = $request -> keperluan;
         $tamu -> save();
         
-        return "Data ".$tamu." Berhasil Disimpan";
-        }
+        return redirect()->route('formulir_berhasil');
+    }
+    function formulir_berhasil(){
+        return view('formulir_berhasil');
+    }
 }

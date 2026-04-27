@@ -1,43 +1,68 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Belajar Laravel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
     <link rel="stylesheet" href="/css/style.css">
 </head>
-<body align="center">
-    <div class="container-judul">
-        <div class="judul">
-            <h1>Pengertian Laravel</h1>
-            <img src="/images/Laravel.png" alt="Logo"> <br>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header / Judul -->
+    <div class="max-w-4xl mx-auto pt-16 pb-10 px-6 text-center">
+        <div class="flex justify-center mb-6">
+            <img src="/images/Laravel.png" alt="Laravel Logo" class="laravel-logo ">
         </div>
-    </div>
-    <div class="container-isi">
-        <div class="isi">
-
-            <div class="logo">
-                <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Laravel</title><path d="M23.642 5.43a.364.364 0 01.014.1v5.149c0 .135-.073.26-.189.326l-4.323 2.49v4.934a.378.378 0 01-.188.326L9.93 23.949a.316.316 0 01-.066.027c-.008.002-.016.008-.024.01a.348.348 0 01-.192 0c-.011-.002-.02-.008-.03-.012-.02-.008-.042-.014-.062-.025L.533 18.755a.376.376 0 01-.189-.326V2.974c0-.033.005-.066.014-.098.003-.012.01-.02.014-.032a.369.369 0 01.023-.058c.004-.013.015-.022.023-.033l.033-.045c.012-.01.025-.018.037-.027.014-.012.027-.024.041-.034H.53L5.043.05a.375.375 0 01.375 0L9.93 2.647h.002c.015.01.027.021.04.033l.038.027c.013.014.02.03.033.045.008.011.02.021.025.033.01.02.017.038.024.058.003.011.01.021.013.032.01.031.014.064.014.098v9.652l3.76-2.164V5.527c0-.033.004-.066.013-.098.003-.01.01-.02.013-.032a.487.487 0 01.024-.059c.007-.012.018-.02.025-.033.012-.015.021-.03.033-.043.012-.012.025-.02.037-.028.014-.01.026-.023.041-.032h.001l4.513-2.598a.375.375 0 01.375 0l4.513 2.598c.016.01.027.021.042.031.012.01.025.018.036.028.013.014.022.03.034.044.008.012.019.021.024.033.011.02.018.04.024.06.006.01.012.021.015.032zm-.74 5.032V6.179l-1.578.908-2.182 1.256v4.283zm-4.51 7.75v-4.287l-2.147 1.225-6.126 3.498v4.325zM1.093 3.624v14.588l8.273 4.761v-4.325l-4.322-2.445-.002-.003H5.04c-.014-.01-.025-.021-.04-.031-.011-.01-.024-.018-.035-.027l-.001-.002c-.013-.012-.021-.025-.031-.04-.01-.011-.021-.022-.028-.036h-.002c-.008-.014-.013-.031-.02-.047-.006-.016-.014-.027-.018-.043a.49.49 0 01-.008-.057c-.002-.014-.006-.027-.006-.041V5.789l-2.18-1.257zM5.23.81L1.47 2.974l3.76 2.164 3.758-2.164zm1.956 13.505l2.182-1.256V3.624l-1.58.91-2.182 1.255v9.435zm11.581-10.95l-3.76 2.163 3.76 2.163 3.759-2.164zm-.376 4.978L16.21 7.087 14.63 6.18v4.283l2.182 1.256 1.58.908zm-8.65 9.654l5.514-3.148 2.756-1.572-3.757-2.163-4.323 2.489-3.941 2.27z"/></svg>
-            </div>
-
-            <div class="deskripsi">
-                <span>
-                    Laravel berfungsi sebagai kerangka kerja pengembangan web berbasis PHP yang mengadopsi pola arsitektur Model-View-Controller (MVC) untuk menciptakan pemisahan yang jelas antara logika aplikasi, manajemen data, dan antarmuka pengguna. Secara teknis, Laravel bertindak sebagai penyedia infrastruktur otomatis bagi pengembang, yang mencakup penanganan aspek-aspek krusial seperti sistem rute (routing), autentikasi keamanan, manajemen sesi, hingga pengelolaan basis data melalui Eloquent ORM. Dengan menggunakan mekanisme migrasi basis data, Laravel juga berfungsi sebagai sistem kendali versi bagi struktur tabel, sehingga kolaborasi dalam tim pengembang dapat berjalan secara sinkron tanpa risiko inkonsistensi data.
-                </span> 
-            </div>
-
-        </div>
-
-        <span>
-            Manfaat utama dari penggunaan Laravel terletak pada peningkatan efisiensi serta standarisasi dalam proses produksi perangkat lunak. Dengan sintaksis yang elegan dan ekspresif, Laravel memungkinkan pengembang untuk membangun aplikasi yang kompleks dengan kode yang lebih ringkas dan mudah dibaca, yang pada akhirnya mempermudah proses pemeliharaan sistem di masa mendatang. Selain itu, Laravel memberikan perlindungan tingkat tinggi terhadap berbagai ancaman siber secara built-in, seperti serangan SQL Injection dan Cross-Site Request Forgery (CSRF). Dukungan ekosistem yang luas serta dokumentasi yang komprehensif juga memastikan bahwa aplikasi yang dibangun memiliki skalabilitas yang baik, mampu beradaptasi dengan pertumbuhan beban trafik, serta mendukung integrasi teknologi modern secara fleksibel.
-        </span><br>
-        <a href="{{route('formulir')}}"><button>isi Buku Tamu</button></a>
-
+        
+        <h1 class="text-5xl font-bold mb-3 title-underline">
+            Pengertian Laravel
+        </h1>
+        <p class="text-lg text-gray-600">Kerangka kerja PHP paling populer untuk pengembangan web modern</p>
     </div>
 
-    <footer>
+    <!-- Isi Utama -->
+    <div class="max-w-4xl mx-auto px-6 pb-16">
+        <div class="content-card bg-white rounded-3xl shadow-lg p-10 md:p-14 fade-in">
+            
+            <div class="prose prose-lg max-w-none text-gray-700 leading-relaxed">
+                <p>
+                    Laravel adalah kerangka kerja pengembangan web berbasis PHP yang mengadopsi pola arsitektur 
+                    <strong>Model-View-Controller (MVC)</strong>. Framework ini dirancang untuk membuat proses pengembangan menjadi lebih cepat, 
+                    bersih, dan menyenangkan dengan menyediakan banyak fitur siap pakai.
+                </p>
+                
+                <p class="mt-6">
+                    Laravel menyediakan infrastruktur lengkap seperti routing, autentikasi, middleware, Eloquent ORM, 
+                    sistem migrasi database, hingga tools untuk testing dan deployment. Sintaksnya yang elegan membuat 
+                    kode lebih mudah dibaca dan dipelihara.
+                </p>
+            </div>
+
+            <div class="mt-10 pt-8 border-t border-gray-100">
+                <p class="text-gray-700 leading-relaxed">
+                    Manfaat utama Laravel adalah <strong>efisiensi tinggi</strong>, keamanan bawaan yang kuat (protection dari SQL Injection, CSRF, dll), 
+                    dokumentasi yang sangat baik, serta komunitas yang besar. Cocok untuk membangun aplikasi kecil hingga enterprise level.
+                </p>
+            </div>
+
+            <!-- Tombol -->
+            <div class="text-center mt-12">
+                <a href="{{route('formulir')}}">
+                    <button class="bg-orange-500 hover:bg-orange-600 text-white px-10 py-4 rounded-2xl text-lg font-medium flex items-center gap-3 mx-auto">
+                        <i class="fas fa-book-open"></i>
+                        Isi Buku Tamu
+                    </button>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center py-8 text-gray-500 text-sm border-t">
         &copy; 2026 Belajar Laravel | CXKcalvin
     </footer>
+
 </body>
 </html>
