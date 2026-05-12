@@ -14,6 +14,11 @@
     <div class="card">
         <h1>⚰ MASUK ⚰</h1>
         <div class="subtitle">Kembali ke dalam kegelapan...</div>
+        @if(@session('gagal'))
+            <div style="color: white">
+                {{ session('gagal') }}
+            </div>
+        @endif
         
         <form action="/login/submit" method="POST">
             @csrf

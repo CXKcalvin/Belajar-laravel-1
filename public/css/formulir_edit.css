@@ -1,0 +1,139 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            min-height: 100vh;
+            background: radial-gradient(circle at 20% 40%, #1f0505, #030000);
+            font-family: 'Segoe UI', monospace;
+            color: #ebcbcb;
+            position: relative;
+        }
+        /* efek noise */
+        body::after {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" opacity="0.05"><path fill="red" d="M10,10 L30,10 L20,25 Z M50,80 L70,90 L55,100 Z M130,40 L150,30 L140,55 Z"/></svg>');
+            background-repeat: repeat;
+            pointer-events: none;
+            z-index: 0;
+        }
+        .edit-container {
+            max-width: 700px;
+            margin: 2rem auto;
+            position: relative;
+            z-index: 2;
+            padding: 0 1rem;
+        }
+        .edit-card {
+            background: rgba(8, 0, 0, 0.85);
+            backdrop-filter: blur(6px);
+            border-radius: 1.2rem;
+            border: 1px solid #a13333;
+            padding: 2rem;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.7), inset 0 1px 0 rgba(255,100,100,0.2);
+        }
+        .edit-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1.8rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .edit-header h4 {
+            font-size: 1.5rem;
+            background: linear-gradient(135deg, #ff6666, #990000);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .btn-cancel {
+            background: #2a1414;
+            border: 1px solid #8b3c3c;
+            padding: 0.4rem 1rem;
+            border-radius: 1.5rem;
+            color: #ffc0c0;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .btn-cancel:hover {
+            background: #4e2525;
+            border-color: #c44;
+        }
+        .form-group {
+            margin-bottom: 1rem;
+        }
+        label {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.8rem;
+            font-weight: bold;
+            color: #f2acac;
+            margin-bottom: 0.3rem;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 0.7rem;
+            background: #180808;
+            border: 1px solid #8b3a3a;
+            border-radius: 0.6rem;
+            color: #ffe5e5;
+            font-size: 0.9rem;
+        }
+        input:focus, select:focus, textarea:focus {
+            border-color: #ff4d4d;
+            outline: none;
+            box-shadow: 0 0 6px #f33;
+            background: #260e0e;
+        }
+        .form-buttons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+        .btn-update {
+            background: linear-gradient(95deg, #9b2c2c, #5e1515);
+            border: none;
+            padding: 0.7rem 1.8rem;
+            border-radius: 2rem;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .btn-update:hover {
+            background: linear-gradient(95deg, #c14242, #7a1a1a);
+            box-shadow: 0 0 9px #f33;
+        }
+        /* efek kabur merah */
+        .blood-splatter {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 90% 10%, rgba(130,0,0,0.15), transparent 70%);
+            pointer-events: none;
+            z-index: 1;
+        }
+        @keyframes fallRed {
+            0% { transform: translateY(-20px) rotate(0deg); opacity: 0.7; }
+            100% { transform: translateY(100vh) rotate(200deg); opacity: 0; }
+        }
+        .red-mote {
+            position: fixed;
+            width: 4px;
+            height: 4px;
+            background: #a11;
+            filter: blur(1px);
+            border-radius: 50%;
+            animation: fallRed linear forwards;
+            pointer-events: none;
+            z-index: 1;
+        }

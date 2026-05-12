@@ -10,6 +10,12 @@
 <body>
     <div class="card">
         <h1>⚠ DAFTAR</h1>
+        @if(@session('gagal'))
+            <div style="color: white">
+                {{ session('gagal') }}
+            </div>
+        @endif
+
         <div class="subtitle">Masukkan data Anda ke dalam kegelapan...</div>
         
         <form action="/register/submit" method="POST">
