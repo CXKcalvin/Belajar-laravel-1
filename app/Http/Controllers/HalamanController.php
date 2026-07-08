@@ -9,10 +9,10 @@ class HalamanController extends Controller
 {
     //Entah Ini Fungsinya Apa
     function index(){
-        return view('Home');
+        return view('home');
     }
     function formulir(){
-        return view("formulir");
+        return view("login");
     }
     function formulir_tambah(Request $request){
         $tamu = new Tamu();

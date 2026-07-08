@@ -12,14 +12,30 @@ class LogincController extends Controller
         return view('login');
     }
 
-    function submitLogin(Request $request){
-        $data = $request->only('email','password');
-            if(Auth::attempt($data)){
-            return view('dashboard');
-        }
-        // jika data tidak sesuai database
-        return "Login Gagal";
+function submitLogin(Request $request)
+{
+    // 1. Validasi input terlebih dahulu (Sangat disarankan demi keamanan)
+    $request->validate([
+        'email' => 'required|email',
+        'password' => 'required',
+    ]);
+
+    $data = $request->only('email', 'password');
+
+    // 2. Proses Otentikasi
+    if (Auth::attempt($data)) {
+        // Regenerasi session untuk mencegah serangan Session Fixation
+        $request->session()->regenerate();
+
+        // REDIRECT ke route dashboard, bukan return view
+        return redirect()->intended('dashboard');
     }
+
+    // 3. Jika login gagal, kembalikan ke halaman login dengan pesan error
+    return back()->withErrors([
+        'email' => 'Email atau password yang Anda masukkan salah.',
+    ])->onlyInput('email'); // Mempertahankan input email agar user tidak perlu ketik ulang
+}
     
     function register(){
         return view('register');
